@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harnet-pytorch"
+version = "0.1.0"
+description = "PyTorch package for HARNet-style realized-volatility models."
+readme = "harnet_torch/README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [
+  { name = "OpenAI Codex + project collaborators" }
+]
+keywords = ["HARNet", "volatility", "forecasting", "pytorch", "time-series"]
+dependencies = [
+  "numpy>=1.24",
+  "scikit-learn>=1.2",
+  "torch>=2.0"
+]
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["harnet_torch"]
